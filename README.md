@@ -7,7 +7,7 @@ Catch broken links before moving a documentation folder or publishing a README. 
 Download [check_links.py](check_links.py) or clone the project. Python 3.10 or later is the only dependency.
 
 ```sh
-git clone https://github.com/limitwebdesign/markdown-path-check.git
+git clone https://github.com/viorelbrisc/markdown-path-check.git
 cd markdown-path-check
 python3 check_links.py .
 python3 check_links.py /path/to/your/repository --json
